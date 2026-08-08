@@ -1,0 +1,11 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+*.db
+/data/documents/*
+/data/indexes/*
+/data/metadata/*
+!data/documents/.gitkeep
+!data/indexes/.gitkeep
+!data/metadata/.gitkeep
